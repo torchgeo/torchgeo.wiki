@@ -28,5 +28,8 @@ Idea: what if we make our own DataLoader class that takes one or more Datasets! 
 
 ## Transforms
 
+Torchvision uses PIL, which isn't compatible with multi-spectral imagery. Although some of our imagery isn't multi-spectral, we don't want to have to implement the same transforms for every possible data structure. Instead, we should probably standardize on torch Tensors. This also has the benefit that transforms can be run on the GPU. Does this mean we need to use nn.Module? See https://discuss.pytorch.org/t/state-of-the-art-for-torchvision-datasets-transforms-models-design/123625 for discussion on this.
+
 ## Models
 
+Radiant Earth + Planetary Computer is planning to distribute pre-trained models, we should support these.
