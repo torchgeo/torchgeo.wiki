@@ -24,6 +24,15 @@ This makes it easy to combine "image" and "target" datasets into a single superv
 
 Again, we need to be able to combine datasets from different categories into a single data loader.
 
+### Geo vs non-Geo
+
+1. Geospatial: contains lat/lon information, time is optional (e.g. Landsat, CDL, etc.)
+2. Non-geospatial: no lat/lon information, only pre-defined images/targets or train-test splits
+
+Any kind of geospatial dataset can be combined with another. Doesn't matter if they use chips/tiles/regions, as long as we have the lat/lon info.
+
+Non-geospatial datasets cannot be combined with each other.
+
 Idea: what if we make our own DataLoader class that takes one or more Datasets! As long as we have a standard method for indexing these datasets, we can handle this. I've never seen a custom DataLoader before, but it should be doable to implement as a subclass. Alternatively, PyTorch has ConcatDataset, why not a horizontal concat instead of a vertical concat? So a Dataset that wraps around an ImageDataset and a TargetDataset.
 
 ## Transforms
