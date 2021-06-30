@@ -24,7 +24,7 @@ This makes it easy to combine "image" and "target" datasets into a single superv
 
 Again, we need to be able to combine datasets from different categories into a single data loader.
 
-### Geo vs Vision
+### Geo vs. Vision
 
 1. Geo: contains lat/lon/proj/crs information, time is optional (e.g. Landsat, CDL, etc.)
 2. Vision: no lat/lon information, only pre-defined images/targets
@@ -32,6 +32,10 @@ Again, we need to be able to combine datasets from different categories into a s
 Any kind of geospatial dataset can be combined with another. Doesn't matter if they use chips/tiles/regions, as long as we have the lat/lon info.
 
 Vision datasets can be combined to increase the size of the dataset. This creates a `ConcatDataset` just like in PyTorch/torchvision. Geo datasets can be combined to create a `ZipDataset`.
+
+### STAC vs. non-STAC
+
+Some datasets use the STAC API. Presumably there are competitors. Datasets stored using the STAC API may allow for a nice base class.
 
 ## GeoDataset
 
