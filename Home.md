@@ -7,7 +7,7 @@ There are many different ways in which we can classify our datasets. This classi
 1. Benchmark: contains both images and targets (e.g. COWC, VHR-10, CV4A Kenya)
 2. Generic: contains only images or targets (e.g. Landsat, Sentinel, CDL, Chesapeake)
 
-The problem with this classification is that we want to be able to combine two "generic" datasets to get a single "benchmark" dataset. For example, we need a way for users to specify an image source (e.g. Landsat, Sentinel) and a target source (e.g. CDL, Chesapeake). It isn't yet clear how one would do this.
+We want to be able to combine two or more "generic" datasets to get a single "benchmark" dataset. For example, we need a way for users to specify an image source (e.g. Landsat, Sentinel) and a target source (e.g. CDL, Chesapeake). Can only combine "generic" datasets if they contain geospatial information. Is this always true?
 
 ### Image vs. Target
 
@@ -18,20 +18,29 @@ This makes it easy to combine "image" and "target" datasets into a single superv
 
 ### Chip vs. Tile vs. Region
 
-1. Chip: pre-defined chips/patches (e.g. COWC, VHR-10, DOTA)
-2. Tile: possibly-overlapping tiles we need to sample chips/patches from (e.g. Landsat, Sentinel, CV4A Kenya)
-3. Region: static maps of stitched-together data (e.g. CDL, Chesapeake Land Cover, static Google Earth imagery)
+1. Chip/Patch: pre-defined chips/patches (e.g. COWC, VHR-10, DOTA)
+2. Tile/Swath: possibly-overlapping tiles we need to sample chips/patches from (e.g. Landsat, Sentinel, CV4A Kenya)
+3. Map/Region: static maps of stitched-together data (e.g. CDL, Chesapeake Land Cover, static Google Earth imagery)
 
 Again, we need to be able to combine datasets from different categories into a single data loader.
 
-### Geo vs non-Geo
+### Geo vs Vision
 
-1. Geospatial: contains lat/lon information, time is optional (e.g. Landsat, CDL, etc.)
-2. Non-geospatial: no lat/lon information, only pre-defined images/targets or train-test splits
+1. Geo: contains lat/lon/proj/crs information, time is optional (e.g. Landsat, CDL, etc.)
+2. Vision: no lat/lon information, only pre-defined images/targets
 
 Any kind of geospatial dataset can be combined with another. Doesn't matter if they use chips/tiles/regions, as long as we have the lat/lon info.
 
-Non-geospatial datasets cannot be combined with each other.
+Vision datasets can be combined to increase the size of the dataset. This creates a `ConcatDataset` just like in PyTorch/torchvision. Geo datasets can be combined to create a `ZipDataset`.
+
+## GeoDataset
+
+1. Calculate the intersection of the bounds of the subdatasets to find where to sample from (easy)
+2. Choose which coordinate system to use for the joint dataset, i.e. what coordinate system the resulting chips will be in(could be an argument)
+3. Choose which spatial resolution to use, i.e. how big each pixel in the resulting chips will be (could be an argument)
+4. Calculate the chips that you will sample in terms of geographic coordinates (not too bad)
+5. This makes the chip_size argument a bit weird -- it is much more natural to specify this in "pixels" so there should be some conversion here
+6. In `__getitem__` you now need to crop chips from each dataset and resample/warp to a common grid (not horrible, but needs to be as fast as possible)
 
 ## Transforms
 
