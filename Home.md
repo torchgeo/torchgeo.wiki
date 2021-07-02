@@ -52,7 +52,7 @@ Many datasets involve large tiles or maps of data, too large to pass directly to
 
 Most of these will need to return a tuple of `(lat, long, width, height, proj, crs, time, etc.)` instead of an int index. This will then be passed to the `__getitem__`.
 
-PyTorch data loaders have two parameters: `sampler` and `batch_sampler`. Most of the time, we only need to use a custom Sampler, and the default BatchSampler will work. We may need to use a custom BatchSampler when the batch axis is replaced by a time axis, for example.
+PyTorch data loaders have two parameters: `sampler` and `batch_sampler`. Most of the time, we only need to use a custom Sampler, and the default BatchSampler will work. We may need to use a custom BatchSampler when the batch axis is replaced by a time axis, for example. Another example is a batch sampler that returns seasonal positive/negative pairs for Seasonal Contrast (https://arxiv.org/abs/2103.16607).
 
 ### GeoSampler
 
