@@ -52,6 +52,10 @@ Many datasets involve large tiles or maps of data, too large to pass directly to
 
 Most of these will need to return a tuple of `(lat, long, width, height, proj, crs, time, etc.)` instead of an int index. This will then be passed to the `__getitem__`.
 
+Idea: use [`rasterio.vrt.WarpedVRT`](https://rasterio.readthedocs.io/en/latest/api/rasterio.vrt.html#rasterio.vrt.WarpedVRT) to combine multiple tiles in each dataset. Then use [`rasterio.windows.Window`](https://rasterio.readthedocs.io/en/latest/topics/windowed-rw.html) to return a single smaller patch.
+
+Problem: Window needs col_offset, row_offset, width, height in pixel coord, but we don't know that ahead of time. Could we? Dataset could have total width and height params, index in pixels instead of lat/long. But then what about reprojections? If combining multiple datasets in different CRS/proj, we need a common way to index them.
+
 PyTorch data loaders have two parameters: `sampler` and `batch_sampler`. Most of the time, we only need to use a custom Sampler, and the default BatchSampler will work. We may need to use a custom BatchSampler when the batch axis is replaced by a time axis, for example. Another example is a batch sampler that returns seasonal positive/negative pairs for Seasonal Contrast (https://arxiv.org/abs/2103.16607).
 
 ### GeoSampler
