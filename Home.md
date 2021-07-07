@@ -56,6 +56,8 @@ Idea: use [`rasterio.vrt.WarpedVRT`](https://rasterio.readthedocs.io/en/latest/a
 
 Problem: Window needs col_offset, row_offset, width, height in pixel coord, but we don't know that ahead of time. Could we? Dataset could have total width and height params, index in pixels instead of lat/long. But then what about reprojections? If combining multiple datasets in different CRS/proj, we need a common way to index them.
 
+`__getitem__` must return geospatial information, otherwise we can't save results to a file or stitch together results.
+
 PyTorch data loaders have two parameters: `sampler` and `batch_sampler`. Most of the time, we only need to use a custom Sampler, and the default BatchSampler will work. We may need to use a custom BatchSampler when the batch axis is replaced by a time axis, for example. Another example is a batch sampler that returns seasonal positive/negative pairs for Seasonal Contrast (https://arxiv.org/abs/2103.16607).
 
 ### GeoSampler
