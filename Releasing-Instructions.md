@@ -1,16 +1,30 @@
+Below is a list of instructions for creating a new release of TorchGeo. In these instructions, assume the release you are creating is for version X.Y.Z.
+
 ## Updating the Code
+
+The exact steps to follow depend on which type of release you are making (which version number you are incrementing).
 
 ### Major Release (X.0.0)
 
 When a backwards-incompatible API change is made, the major version is incremented. However, TorchGeo is still in beta, so until a 1.0.0 release is made, the major version will not be incremented and users should expect backwards-incompatible API changes.
 
-### Minor Release (0.Y.0)
+### Minor Release (X.Y.0)
 
 When a new feature is added, the minor version is incremented. To create a minor release, complete the following steps:
 
-1.
+- [x] On Slack, issue a "last call" for new features. Once a new release branch is created, only bug fixes will be accepted to this branch
+- [x] Create a new release branch: `git checkout -b releases/vX.Y`
+- [x] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
+- [ ] Commit this change: `git commit -am "X.Y.0 release"`
+- [ ] Push to GitHub and open a draft PR
+- [ ] Ensure that all unit and integration tests pass and that we have 100% coverage
+- [ ] Mark the PR as "Ready for review" and merge once approved
+- [ ] Make sure the release branch didn't get automatically closed, restore if needed
+- [ ] Return to the main branch: `git switch main`
+- [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0 to X.Y+1.0.dev0
+- [ ] Commit and push this change
 
-### Patch Release (0.0.Z)
+### Patch Release (X.Y.Z)
 
 When bug fixes are made to a release, the patch version is incremented.
 
@@ -24,7 +38,8 @@ When bug fixes are made to a release, the patch version is incremented.
 
 ## References
 
-The following external references are useful to understand how release branches and version numbers work:
+The following external references may be useful to understand how releasing works:
 
 * [Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
 * [Semantic versioning](https://semver.org/)
+* [Spack's release procedure](https://spack.readthedocs.io/en/latest/developer_guide.html#releases)
