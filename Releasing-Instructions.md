@@ -12,7 +12,7 @@ When a backwards-incompatible API change is made, the major version is increment
 
 When a new feature is added, the minor version is incremented. To create a minor release, complete the following steps:
 
-- [x] On Slack, issue a "last call" for new features. Once a new release branch is created, only bug fixes will be accepted to this branch
+- [x] On Slack, issue a "last call" for new features. Once a new release branch is created, only bug fixes will be accepted
 - [x] Create a new release branch: `git checkout -b releases/vX.Y`
 - [x] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
 - [ ] Commit this change: `git commit -am "X.Y.0 release"`
