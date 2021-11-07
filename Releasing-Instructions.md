@@ -15,8 +15,8 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [x] On Slack, issue a "last call" for new features. Once a new release branch is created, only bug fixes will be accepted
 - [x] Create a new release branch: `git checkout -b releases/vX.Y`
 - [x] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
-- [ ] Commit this change: `git commit -am "X.Y.0 release"`
-- [ ] Push to GitHub and open a draft PR
+- [x] Commit this change: `git commit -am "X.Y.0 release"`
+- [x] Push to GitHub and open a draft PR
 - [ ] Ensure that all unit and integration tests pass and that we have 100% coverage
 - [ ] Mark the PR as "Ready for review" and merge once approved
 - [ ] Make sure the release branch didn't get automatically closed, restore if needed
