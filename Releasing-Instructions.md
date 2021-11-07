@@ -1,6 +1,6 @@
 Below is a list of instructions for creating a new release of TorchGeo. In these instructions, assume the release you are creating is for version X.Y.Z.
 
-## Updating the Code
+## Code Updates
 
 The exact steps to follow depend on which type of release you are making (which version number you are incrementing).
 
@@ -30,11 +30,21 @@ When bug fixes are made to a release, the patch version is incremented.
 
 ## Releasing
 
+### GitHub
+
+Follow the instructions at https://help.github.com/en/github/administering-a-repository/creating-releases
+
 ### PyPI
+
+Follow the instructions at https://packaging.python.org/tutorials/packaging-projects/
 
 ### Conda
 
+Submit a PR to https://github.com/conda-forge/torchgeo-feedstock
+
 ### Spack
+
+Submit a PR to https://github.com/spack/spack
 
 ## References
 
