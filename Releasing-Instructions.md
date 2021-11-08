@@ -12,17 +12,17 @@ When a backwards-incompatible API change is made, the major version is increment
 
 When a new feature is added, the minor version is incremented. To create a minor release, complete the following steps:
 
-* On Slack, issue a "last call" for new features. Once a new release branch is created, only bug fixes will be accepted
-* Create a new release branch: `git checkout -b releases/vX.Y`
-* Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
-* Commit this change: `git commit -am "X.Y.0 release"`
-* Push to GitHub and open a draft PR
-* Ensure that all unit and integration tests pass and that we have 100% coverage
-* Mark the PR as "Ready for review" and merge once approved
-* Make sure the release branch didn't get automatically closed, restore if needed
-* Return to the main branch: `git switch main`
-* Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0 to X.Y+1.0.dev0
-* Commit and push this change
+1. On Slack, issue a "last call" for new features. Once a new release branch is created, only bug fixes will be accepted
+2. Create a new release branch: `git checkout -b releases/vX.Y`
+3. Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
+4. Commit this change: `git commit -am "X.Y.0 release"`
+5. Push to GitHub and open a draft PR
+6. Ensure that all unit and integration tests pass and that we have 100% coverage
+7. Mark the PR as "Ready for review" and merge once approved
+8. Make sure the release branch didn't get automatically closed, restore if needed
+9. Return to the main branch: `git switch main`
+10. Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0 to X.Y+1.0.dev0
+11. Commit and push this change
 
 ### Patch Release (X.Y.Z)
 
