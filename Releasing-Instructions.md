@@ -25,6 +25,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Commit and push this change
 - [ ] Increment the `version:` in `CITATION.cff` to X.Y.0
 - [ ] Increment the `date-released:` in `CITATION.cff` to today's date
+- [ ] Create a new versioned release on Read the Docs and make it active
 
 ### Patch Release (X.Y.Z)
 
