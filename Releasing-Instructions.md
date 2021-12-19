@@ -34,7 +34,7 @@ When bug fixes are made to a release, the patch version is incremented.
 - [ ] Inspect the X.Y+1.0 milestone and issues/PRs that don't have a milestone, make sure there is nothing that belongs in X.Y.Z
 - [ ] Create a new milestone for X.Y.Z+1, move all unfinished items from the X.Y.Z milestone to this
 - [ ] Switch to the release branch: `git switch releases/vX.Y`
-- [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.Z-1 to X.Y.Z
+- [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.Z-1 to X.Y.Z, commit
 - [ ] Use `git cherry-pick` to add commits from the X.Y.Z milestone to this branch, some may require manual handling
 - [ ] Push these updates to GitHub
 - [ ] Ensure that all unit and integration tests pass and that we have 100% coverage with no test/docs warnings
