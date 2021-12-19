@@ -13,23 +13,26 @@ When a backwards-incompatible API change is made, the major version is increment
 When a new feature is added, the minor version is incremented. To create a minor release, complete the following steps:
 
 - [ ] On Slack, issue a "last call" for new features. Once a new release branch is created, only bug fixes will be accepted
-- [ ] Create a new release branch: `git checkout -b releases/vX.Y`
+- [ ] Create a new milestone for X.Y+1.0, move all unfinished items from the X.Y.0 milestone to this
+- [ ] Create a new release branch: `git switch main; git checkout -b releases/vX.Y`
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
 - [ ] Commit this change: `git commit -am "X.Y.0 release"`
 - [ ] Push to GitHub and open a draft PR
-- [ ] Ensure that all unit and integration tests pass and that we have 100% coverage
+- [ ] Ensure that all unit and integration tests pass and that we have 100% coverage with no test/docs warnings
 - [ ] Mark the PR as "Ready for review" and merge once approved
 - [ ] Make sure the release branch didn't get automatically closed, restore if needed
 - [ ] Return to the main branch: `git switch main`
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0 to X.Y+1.0.dev0
 - [ ] Commit and push this change
-- [ ] Increment the `version:` in `CITATION.cff` to X.Y.0
-- [ ] Increment the `date-released:` in `CITATION.cff` to today's date
-- [ ] Create a new versioned release on Read the Docs and make it active
 
 ### Patch Release (X.Y.Z)
 
 When bug fixes are made to a release, the patch version is incremented.
+
+- [ ] Inspect the X.Y.Z milestone, make sure that only bug fixes are included, no new features or API changes
+- [ ] Inspect the X.Y+1.0 milestone and issues/PRs that don't have a milestone, make sure there is nothing that belongs in X.Y.Z
+- [ ] Create a new milestone for X.Y.Z+1, move all unfinished items from the X.Y.Z milestone to this
+- [ ] 
 
 ## Releasing
 
@@ -48,6 +51,10 @@ Submit a PR to https://github.com/conda-forge/torchgeo-feedstock
 ### Spack
 
 Submit a PR to https://github.com/spack/spack
+
+### Read the Docs
+
+Create a new versioned release on Read the Docs and make it active
 
 ## References
 
