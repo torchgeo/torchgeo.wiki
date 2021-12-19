@@ -21,6 +21,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Ensure that all unit and integration tests pass and that we have 100% coverage with no test/docs warnings
 - [ ] Mark the PR as "Ready for review" and merge once approved
 - [ ] Make sure the release branch didn't get automatically closed, restore if needed
+- [ ] Close the X.Y.0 milestone
 - [ ] Return to the main branch: `git switch main`
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0 to X.Y+1.0.dev0
 - [ ] Commit and push this change
@@ -32,7 +33,6 @@ When bug fixes are made to a release, the patch version is incremented.
 - [ ] Inspect the X.Y.Z milestone, make sure that only bug fixes are included, no new features or API changes
 - [ ] Inspect the X.Y+1.0 milestone and issues/PRs that don't have a milestone, make sure there is nothing that belongs in X.Y.Z
 - [ ] Create a new milestone for X.Y.Z+1, move all unfinished items from the X.Y.Z milestone to this
-- [ ] 
 
 ## Releasing
 
