@@ -33,6 +33,7 @@ When bug fixes are made to a release, the patch version is incremented.
 - [ ] Inspect the X.Y.Z milestone, make sure that only bug fixes are included, no new features or API changes
 - [ ] Inspect the X.Y+1.0 milestone and issues/PRs that don't have a milestone, make sure there is nothing that belongs in X.Y.Z
 - [ ] Create a new milestone for X.Y.Z+1, move all unfinished items from the X.Y.Z milestone to this
+- [ ] Switch to the release branch: `git switch releases/vX.Y`
 
 ## Releasing
 
