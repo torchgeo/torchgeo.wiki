@@ -38,6 +38,7 @@ When bug fixes are made to a release, the patch version is incremented.
 - [ ] Use `git cherry-pick` to add commits from the X.Y.Z milestone to this branch, some may require manual handling
 - [ ] Push these updates to GitHub
 - [ ] Ensure that all unit and integration tests pass and that we have 100% coverage with no test/docs warnings
+- [ ] Close the X.Y.Z milestone
 
 ## Releasing
 
