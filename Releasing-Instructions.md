@@ -48,6 +48,11 @@ When bug fixes are made to a release, the patch version is incremented.
 
 Follow the instructions at https://help.github.com/en/github/administering-a-repository/creating-releases
 
+Format of the release notes should generally follow prior release notes. List of contributors to a specific release can be gathered from:
+```console
+$ git shortlog -se vX.Y.Z...
+```
+
 ### PyPI
 
 Follow the instructions at https://packaging.python.org/tutorials/packaging-projects/
