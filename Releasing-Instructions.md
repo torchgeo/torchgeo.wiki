@@ -59,15 +59,11 @@ Follow the instructions at https://packaging.python.org/tutorials/packaging-proj
 
 ### Conda
 
-Submit a PR to https://github.com/conda-forge/torchgeo-feedstock
+Submit a PR to https://github.com/conda-forge/torchgeo-feedstock. If you wait long enough, a bot will open a PR for you, you just need to make sure the dependency versions are updated and the linter passes.
 
 ### Spack
 
 Submit a PR to https://github.com/spack/spack
-
-### Read the Docs
-
-Create a new versioned release on Read the Docs and make it active
 
 ## References
 
