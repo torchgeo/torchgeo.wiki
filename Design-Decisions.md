@@ -1,6 +1,6 @@
 ## Datasets
 
-There are many different ways in which we can classify our datasets. This classification allows us to create abstract base classes to ensure a uniform API for all subclasses.
+There are many different ways in which we can classify our datasets. This classification allows us to create abstract base classes to ensure a uniform API for all subclasses. It's also important for organizing the documentation.
 
 ### Benchmark vs. Generic
 
@@ -8,6 +8,10 @@ There are many different ways in which we can classify our datasets. This classi
 2. Generic: contains only images or targets (e.g. Landsat, Sentinel, CDL, Chesapeake)
 
 We want to be able to combine two or more "generic" datasets to get a single "benchmark" dataset. For example, we need a way for users to specify an image source (e.g. Landsat, Sentinel) and a target source (e.g. CDL, Chesapeake). Can only combine "generic" datasets if they contain geospatial information. Is this always true?
+
+### Curated vs. Uncurated
+
+Alternate names for benchmark vs. generic, otherwise identical.
 
 ### Image vs. Target
 
@@ -31,7 +35,7 @@ Again, we need to be able to combine datasets from different categories into a s
 
 Any kind of geospatial dataset can be combined with another. Doesn't matter if they use chips/tiles/regions, as long as we have the lat/lon info.
 
-Vision datasets can be combined to increase the size of the dataset. This creates a `ConcatDataset` just like in PyTorch/torchvision. Geo datasets can be combined to create a `ZipDataset`.
+Vision datasets can be combined to increase the size of the dataset. This creates a `ConcatDataset` just like in PyTorch/torchvision. Geo datasets can be combined to create a `UnionDataset` or `IntersectionDataset`.
 
 ### STAC vs. non-STAC
 
@@ -72,7 +76,7 @@ Randomly sample chips from the region of interest. Useful for training.
 
 Takes arguments like stride and chip size, and returns possibly overlapping chips. If stride > chip size, no overlap. Useful for prediction.
 
-### ExistingGeoSampler
+### PreChippedGeoSampler
 
 What if chips are already defined in the dataset? In that case, we will want to use those and index normally.
 
