@@ -12,7 +12,8 @@ When a backwards-incompatible API change is made, the major version is increment
 
 When a new feature is added, the minor version is incremented. To create a minor release, complete the following steps:
 
-- [ ] On Slack, issue a "last call" for new features. Once a new release branch is created, only bug fixes will be accepted
+- [ ] Create a new discussion titled "X.Y.0 Release Timeline" and pin it
+- [ ] Issue a "last call" for new features in this discussion and on Slack
 - [ ] Create new milestones for X.Y+1.0 and X.Y.1
 - [ ] Move all unfinished items from the X.Y.0 milestone to X.Y+1.0
 - [ ] Move all unfinished items from the X.Y-1.* milestone to X.Y.1
@@ -21,18 +22,20 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Commit this change: `git commit -am "X.Y.0 release"`
 - [ ] Push to GitHub and open a draft PR
 - [ ] Check to make sure that dependency versions are still correct
-- [ ] Ensure that all unit and integration tests pass and that we have 100% coverage with no test/docs warnings
+- [ ] Ensure that all unit and integration tests pass
 - [ ] Mark the PR as "Ready for review" and merge once approved
 - [ ] Make sure the release branch didn't get automatically closed, restore if needed
-- [ ] Close the X.Y.0 milestone
+- [ ] Close the X.Y.0 milestone, unpin the X.Y.0 discussion
 - [ ] Return to the main branch: `git switch main`
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0 to X.Y+1.0.dev0
 - [ ] Commit and push this change
 
 ### Patch Release (X.Y.Z)
 
-When bug fixes are made to a release, the patch version is incremented.
+When bug fixes are made to a release, the patch version is incremented. To create a patch release, complete the following steps:
 
+- [ ] Create a new discussion titled "X.Y.Z Release Timeline" and pin it
+- [ ] Issue a "last call" for new bug fixes in this discussion and on Slack
 - [ ] Inspect the X.Y.Z milestone, make sure that only bug fixes are included, no new features or API changes
 - [ ] Inspect the X.Y+1.0 milestone and issues/PRs that don't have a milestone, make sure there is nothing that belongs in X.Y.Z
 - [ ] Create a new milestone for X.Y.Z+1, move all unfinished items from the X.Y.Z milestone to this
@@ -41,7 +44,7 @@ When bug fixes are made to a release, the patch version is incremented.
 - [ ] Use `git cherry-pick` to add commits from the X.Y.Z milestone to this branch, some may require manual handling
 - [ ] Push these updates to GitHub
 - [ ] Ensure that all unit and integration tests pass and that we have 100% coverage with no test/docs warnings
-- [ ] Close the X.Y.Z milestone
+- [ ] Close the X.Y.Z milestone, unpin the X.Y.Z discussion
 
 ## Releasing
 
