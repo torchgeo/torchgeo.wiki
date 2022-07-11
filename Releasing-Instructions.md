@@ -66,6 +66,8 @@ $ git shortlog -se vX.Y.Z...
 
 Follow the instructions at https://packaging.python.org/en/latest/tutorials/packaging-projects/#generating-distribution-archives
 
+Make sure you are on the `releases/vX.Y` branch when building the dist.
+
 ### Conda
 
 Submit a PR to https://github.com/conda-forge/torchgeo-feedstock
