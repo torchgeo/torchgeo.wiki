@@ -64,7 +64,7 @@ $ git shortlog -se vX.Y.Z...
 
 ### PyPI
 
-Follow the instructions at https://packaging.python.org/tutorials/packaging-projects/
+Follow the instructions at https://packaging.python.org/en/latest/tutorials/packaging-projects/#generating-distribution-archives
 
 ### Conda
 
