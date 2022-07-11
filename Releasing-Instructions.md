@@ -28,7 +28,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Mark the PR as "Ready for review" and merge once approved
 - [ ] The release branch will be automatically deleted, restore it for future use
 - [ ] Close the X.Y.0 milestone, unpin the X.Y.0 discussion
-- [ ] Return to the main branch: `git switch main`
+- [ ] Return to the main branch: `git switch main; git pull`
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0 to X.Y+1.0.dev0
 - [ ] Commit and push this change
 
