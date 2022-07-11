@@ -22,7 +22,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
 - [ ] Commit this change: `git commit -am "X.Y.0 release"`
 - [ ] Push to GitHub and open a draft PR
-- [ ] Check to make sure that dependency versions are still correct
+- [ ] Ensure that dependency versions are still correct
 - [ ] Ensure that all new features are marked with `versionadded` or `versionchanged`
 - [ ] Ensure that all unit and integration tests pass
 - [ ] Mark the PR as "Ready for review" and merge once approved
@@ -45,6 +45,7 @@ When bug fixes are made to a release, the patch version is incremented. To creat
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.Z-1 to X.Y.Z, commit
 - [ ] Use `git cherry-pick` to add commits from the X.Y.Z milestone to this branch, some may require manual handling
 - [ ] Push these updates to GitHub
+- [ ] Ensure that dependency versions are still correct
 - [ ] Ensure that all unit and integration tests pass
 - [ ] Mark the PR as "Ready for review" and merge once approved
 - [ ] Make sure the release branch didn't get automatically deleted, restore if needed
