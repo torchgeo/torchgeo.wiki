@@ -59,6 +59,7 @@ Format of the release notes should generally follow prior release notes. List of
 ```console
 $ git shortlog -se vX.Y.Z...
 ```
+However, this lists actual names and emails, not GitHub handles. It's also not very accurate, it will included patch releases prior to a minor release due to the way we handle branches. A better way is to look through all PRs in the milestone.
 
 ### PyPI
 
