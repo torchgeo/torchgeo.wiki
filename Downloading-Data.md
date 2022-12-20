@@ -11,4 +11,4 @@
 8. In the Launcher tab, open a new Python 3 notebook
 9. Copy-n-paste the code from the Explorer
 10. The code will print the URLs for all files in your search query
-11. Use wget or curl to manually download those locally
+11. Click the links to download, or use wget or curl to manually download those locally
