@@ -1,3 +1,21 @@
+Note that most sites will require you to create an account and log in before you can download any data.
+
+## ASF DAAC
+
+1. Go to https://search.asf.alaska.edu/
+2. Zoom to the area of interest on the map
+3. Draw a bounding box around the area of interest
+4. Change any other required search criteria
+5. Choose an image you would like to download
+6. Click the "On Demand" button (3 squares) next to the image
+7. Under "RTC GAMMA", click "Add 1 GRD_HD job"
+8. Repeat for all files you would like to download
+9. When ready, click the "On Demand" button at the top of the page
+10. Click on "On Demand Queue"
+11. Change any processing options as required
+12. Submit the jobs
+13. Refresh and check the "Downloads" tab when they are ready
+
 ## Planetary Computer
 
 1. Find a dataset of interest: https://planetarycomputer.microsoft.com/catalog
