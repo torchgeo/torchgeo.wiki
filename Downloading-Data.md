@@ -14,7 +14,9 @@ Note that most sites will require you to create an account and log in before you
 10. Click on "On Demand Queue"
 11. Change any processing options as required
 12. Submit the jobs
-13. Refresh and check the "Downloads" tab when they are ready
+13. Click on "On Demand" and "Submitted Products"
+13. When they're ready, click "Add to Downloads"
+14. Download when ready
 
 ## Planetary Computer
 
