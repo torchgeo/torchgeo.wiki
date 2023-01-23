@@ -14,7 +14,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 
 - [ ] Create a new discussion titled "X.Y.0 Release Timeline" and pin it
 - [ ] Issue a "last call" for new features in this discussion and on Slack
-- [ ] Create new milestones for X.Y+1.0 and X.Y.1
+- [ ] Create new milestones for X.Y.1 and X.Y+1.0
 - [ ] Move all unfinished items from the X.Y.0 milestone to X.Y+1.0
 - [ ] Move all unfinished items from the X.Y-1.* milestone to X.Y.1
 - [ ] Make sure all PRs worth mentioning in release notes are in X.Y.0 milestone
