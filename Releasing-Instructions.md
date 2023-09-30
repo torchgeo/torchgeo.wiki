@@ -21,7 +21,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Create a new release branch: `git switch main; git checkout -b releases/vX.Y`
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
 - [ ] Commit this change: `git commit -am "X.Y.0 release"`
-- [ ] Push to GitHub and open a draft PR
+- [ ] `git push upstream` and open a draft PR
 - [ ] Ensure that dependency versions are still correct
 - [ ] Ensure that all new features are marked with `versionadded` or `versionchanged`
 - [ ] Ensure that all unit and integration tests pass
