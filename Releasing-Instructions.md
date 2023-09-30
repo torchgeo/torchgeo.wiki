@@ -31,7 +31,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Close the X.Y.0 milestone, unpin the X.Y.0 discussion
 - [ ] Return to the main branch: `git switch main; git pull`
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0 to X.Y+1.0.dev0
-- [ ] Commit and push this change
+- [ ] Submit a PR and merge this change
 
 ### Patch Release (X.Y.Z)
 
