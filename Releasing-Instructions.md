@@ -51,6 +51,10 @@ When bug fixes are made to a release, the patch version is incremented. To creat
 - [ ] Write a draft of the release notes on the "X.Y.Z Release Timeline" discussion
 - [ ] Close the X.Y.Z milestone, unpin the X.Y.Z discussion
 
+### Useful Scripts
+
+- [Retrieve contributors for a milestone](https://gist.github.com/nilsleh/e54ea7ca985989185d32bad542e30686)
+
 ## Releasing
 
 ### GitHub
