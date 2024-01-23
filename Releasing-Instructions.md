@@ -18,6 +18,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Move all unfinished items from the X.Y.0 milestone to X.Y+1.0
 - [ ] Move all unfinished items from the X.Y-1.* milestone to X.Y.1
 - [ ] Make sure all PRs worth mentioning in release notes are in X.Y.0 milestone
+- [ ] Update https://torchgeo.readthedocs.io/en/latest/user/alternatives.html with new stats
 - [ ] Create a new release branch: `git switch main; git checkout -b releases/vX.Y`
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
 - [ ] Commit this change: `git commit -am "X.Y.0 release"`
@@ -82,6 +83,12 @@ If you wait long enough, a bot will open a PR for you, you just need to make sur
 ### Spack
 
 Submit a PR to https://github.com/spack/spack
+
+## Announcing
+
+- [ ] Announce new release on Slack
+- [ ] Announce new release on LinkedIn: https://www.linkedin.com/groups/12698393/
+- [ ] Announce new release on OSGeo: https://www.osgeo.org/projects/torchgeo/
 
 ## References
 
