@@ -25,7 +25,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] `git push upstream` and open a draft PR
 - [ ] Ensure that dependency versions are still correct
 - [ ] Ensure that all new features are marked with `versionadded` or `versionchanged`
-- [ ] Ensure that all unit and integration tests pass
+- [ ] Ensure that all unit and integration tests pass with no warnings
 - [ ] Mark the PR as "Ready for review" and merge once approved
 - [ ] Write a draft of the release notes on the "X.Y.Z Release Timeline" discussion
 - [ ] The release branch will be automatically deleted, restore it for future use
@@ -48,7 +48,7 @@ When bug fixes are made to a release, the patch version is incremented. To creat
 - [ ] Use `git cherry-pick` to add commits from the X.Y.Z milestone to this branch, some may require manual handling
 - [ ] Push these updates to GitHub, no need to open a PR
 - [ ] Ensure that dependency versions are still correct
-- [ ] Ensure that all unit and integration tests pass
+- [ ] Ensure that all unit and integration tests pass with no warnings
 - [ ] Write a draft of the release notes on the "X.Y.Z Release Timeline" discussion
 - [ ] Close the X.Y.Z milestone, unpin the X.Y.Z discussion
 
