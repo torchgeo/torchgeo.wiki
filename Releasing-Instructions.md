@@ -87,6 +87,7 @@ Submit a PR to https://github.com/spack/spack
 ## Announcing
 
 - [ ] Announce new release on Slack
+- [ ] Announce new release on Twitter
 - [ ] Announce new release on LinkedIn: https://www.linkedin.com/groups/12698393/
 - [ ] Announce new release on OSGeo: https://www.osgeo.org/projects/torchgeo/
 
