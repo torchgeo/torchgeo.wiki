@@ -52,10 +52,6 @@ When bug fixes are made to a release, the patch version is incremented. To creat
 - [ ] Write a draft of the release notes on the "X.Y.Z Release Timeline" discussion
 - [ ] Close the X.Y.Z milestone, unpin the X.Y.Z discussion
 
-### Useful Scripts
-
-- [Retrieve contributors for a milestone](https://gist.github.com/nilsleh/e54ea7ca985989185d32bad542e30686)
-
 ## Releasing
 
 ### GitHub
@@ -66,7 +62,7 @@ Format of the release notes should generally follow prior release notes. List of
 ```console
 $ git shortlog -se vX.Y.Z...
 ```
-However, this lists actual names and emails, not GitHub handles. It's also not very accurate, it will included patch releases prior to a minor release due to the way we handle branches. A better way is to look through all PRs in the milestone.
+However, this lists actual names and emails, not GitHub handles. It's also not very accurate, it will included patch releases prior to a minor release due to the way we handle branches. A better way is to look through all PRs in the milestone. [This script](https://gist.github.com/nilsleh/e54ea7ca985989185d32bad542e30686) makes up for some of these shortcomings.
 
 ### PyPI
 
