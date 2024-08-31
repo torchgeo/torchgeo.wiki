@@ -18,6 +18,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Move all unfinished items from the X.Y.0 milestone to X.Y+1.0
 - [ ] Move all unfinished items from the X.Y-1.* milestone to X.Y.1
 - [ ] Make sure all PRs worth mentioning in release notes are in the X.Y.0 milestone (_hint_: use `-author:app/dependabot`)
+- [ ] Use `sphinx-build linkcheck` to check for broken links and redirects
 - [ ] Update https://torchgeo.readthedocs.io/en/latest/user/alternatives.html with new stats
 - [ ] Create a new release branch: `git switch main; git checkout -b releases/vX.Y`
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
