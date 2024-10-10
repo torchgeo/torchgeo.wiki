@@ -69,9 +69,7 @@ However, this lists actual names and emails, not GitHub handles. It's also not v
 
 ### PyPI
 
-Follow the instructions at https://packaging.python.org/en/latest/tutorials/packaging-projects/#generating-distribution-archives
-
-Make sure you are on the `releases/vX.Y` branch when building the dist.
+TorchGeo uses continuous distribution (CD) to automatically publish the release to PyPI once the release is published on GitHub.
 
 ### Conda
 
