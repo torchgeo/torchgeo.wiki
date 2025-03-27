@@ -6,7 +6,7 @@ The exact steps to follow depend on which type of release you are making (which 
 
 ### Major Release (X.0.0)
 
-When a backwards-incompatible API change is made, the major version is incremented. However, TorchGeo is still in alpha, so until a 1.0.0 release is made, the major version will not be incremented and users should expect backwards-incompatible API changes.
+When a backwards-incompatible API change is made, the major version is incremented. However, TorchGeo is still in beta, so until a 1.0.0 release is made, the major version will not be incremented and users should expect backwards-incompatible API changes with a 1-minor release deprecation schedule.
 
 ### Minor Release (X.Y.0)
 
