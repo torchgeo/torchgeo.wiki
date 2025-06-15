@@ -6,7 +6,7 @@ The exact steps to follow depend on which type of release you are making (which 
 
 ### Major Release (X.0.0)
 
-When a backwards-incompatible API change is made, the major version is incremented. However, TorchGeo is still in beta, so until a 1.0.0 release is made, the major version will not be incremented and users should expect backwards-incompatible API changes with a 1-minor release deprecation schedule.
+When a backwards-incompatible API change is required and migration is not possible with deprecation, the major version is incremented. Major releases should involve a series of release candidates preceding the final release.
 
 ### Minor Release (X.Y.0)
 
@@ -24,7 +24,6 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
 - [ ] Commit this change: `git commit -am "X.Y.0 release"`
 - [ ] `git push upstream` and open a draft PR
-- [ ] Ensure that dependency versions are still correct
 - [ ] Ensure that all new features are marked with `versionadded` or `versionchanged`
 - [ ] Ensure that all unit and integration tests pass with no warnings
 - [ ] Mark the PR as "Ready for review" and merge once approved
@@ -42,14 +41,15 @@ When bug fixes are made to a release, the patch version is incremented. To creat
 
 - [ ] Create a new discussion titled "X.Y.Z Release Timeline" and pin it
 - [ ] Issue a "last call" for new bug fixes in this discussion and on Slack
+- [ ] Create a new milestone for X.Y.Z+1
+- [ ] Move all unfinished items from the X.Y.Z milestone to X.Y.Z+1
+- [ ] Make sure all PRs are in the X.Y.Z milestone (_hint_: use `-author:app/dependabot no:milestone is:merged`)
 - [ ] Inspect the X.Y.Z milestone, make sure that only bug fixes are included, no new features or API changes
-- [ ] Inspect the X.Y+1.0 milestone and issues/PRs that don't have a milestone, make sure there is nothing that belongs in X.Y.Z
-- [ ] Create a new milestone for X.Y.Z+1, move all unfinished items from the X.Y.Z milestone to this
+- [ ] Inspect the X.Y+1.0 milestone, make sure there is nothing that belongs in X.Y.Z
 - [ ] Switch to the release branch: `git switch releases/vX.Y`
 - [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.Z-1 to X.Y.Z, commit
 - [ ] Use `git cherry-pick` to add commits from the X.Y.Z milestone to this branch, some may require manual handling
 - [ ] Push these updates to GitHub, no need to open a PR
-- [ ] Ensure that dependency versions are still correct
 - [ ] Ensure that all unit and integration tests pass with no warnings
 - [ ] Write a draft of the release notes and share with other maintainers
 - [ ] Publish the release when ready
