@@ -79,7 +79,7 @@ If you wait long enough, a bot will open a PR for you, you just need to make sur
 
 ### Spack
 
-Submit a PR to https://github.com/spack/spack
+Submit a PR to https://github.com/spack/spack-packages
 
 ## Announcing
 
