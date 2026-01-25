@@ -8,6 +8,11 @@ The exact steps to follow depend on which type of release you are making (which 
 
 When a backwards-incompatible API change is required and migration is not possible with deprecation, the major version is incremented. Major releases should involve a series of release candidates preceding the final release.
 
+In addition to all of the steps required for a minor release, major releases should also:
+
+- [ ] Remove all deprecated features and deprecation warnings
+- [ ] Remove all `versionadded` and `versionchanged` directives
+
 ### Minor Release (X.Y.0)
 
 When a new feature is added, the minor version is incremented. To create a minor release, complete the following steps:
