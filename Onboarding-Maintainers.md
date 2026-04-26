@@ -1,0 +1,10 @@
+- [ ] Current maintainers invite a new maintainer who satisfies the [maintainer criteria](https://github.com/torchgeo/torchgeo/blob/main/.github/MAINTAINERS.md#how-to-join)
+- [ ] New maintainer opens a PR to add their name to https://github.com/torchgeo/torchgeo/blob/main/.github/MAINTAINERS.md and pyproject.toml
+- [ ] Current maintainers vote on PR to approve
+- [ ] PR merged when 2/3 supermajority is achieved
+- [ ] Add to https://github.com/torchgeo/torchgeo/settings/access 
+- [ ] Add to https://app.readthedocs.org/dashboard/torchgeo/users/
+- [ ] Add to https://app.codecov.io/members/gh/torchgeo 
+- [ ] Add to https://pypi.org/manage/project/torchgeo/collaboration/
+- [ ] Add to https://github.com/conda-forge/torchgeo-feedstock
+- [ ] Add to https://github.com/spack/spack-packages/blob/develop/repos/spack_repo/builtin/packages/py_torchgeo/package.py
