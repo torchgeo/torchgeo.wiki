@@ -1,5 +1,5 @@
 - [ ] Current maintainers invite a new maintainer who satisfies the [maintainer criteria](https://github.com/torchgeo/torchgeo/blob/main/.github/MAINTAINERS.md#how-to-join)
-- [ ] New maintainer opens a PR to add their name to https://github.com/torchgeo/torchgeo/blob/main/.github/MAINTAINERS.md and pyproject.toml
+- [ ] New maintainer opens a PR to add their name to `.github/CODEOWNERS`, `.github/MAINTAINERS.md`, and `pyproject.toml`
 - [ ] Current maintainers vote on PR to approve
 - [ ] PR merged when 2/3 supermajority is achieved
 - [ ] Add to super secret #maintainers channel on Slack
