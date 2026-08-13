@@ -22,11 +22,11 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] Create new milestones for X.Y.1 and X.Y+1.0
 - [ ] Move all unfinished items from the X.Y.0 milestone to X.Y+1.0
 - [ ] Move all unfinished items from the X.Y-1.* milestone to X.Y.1
-- [ ] Make sure all PRs are in the X.Y.0 milestone (_hint_: use `-author:app/dependabot no:milestone is:merged`)
+- [ ] Make sure all merged PRs are in a milestone (_hint_: use `-author:app/dependabot no:milestone is:merged`)
 - [ ] Use `sphinx-build linkcheck` to check for broken links and redirects
 - [ ] Update https://torchgeo.readthedocs.io/en/latest/user/alternatives.html with new stats
 - [ ] Create a new release branch: `git switch main; git checkout -b releases/vX.Y`
-- [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0.dev0 to X.Y.0
+- [ ] Run `uv version --bump stable`
 - [ ] Commit this change: `git commit -am "X.Y.0 release"`
 - [ ] `git push upstream` and open a draft PR
 - [ ] Ensure that all new features are marked with `versionadded` or `versionchanged`
@@ -38,7 +38,7 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] The release branch will be automatically deleted, restore it for future use
 - [ ] Close the X.Y.0 milestone, unpin the X.Y.0 discussion
 - [ ] Return to the main branch: `git switch main; git pull`
-- [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.0 to X.Y+1.0.dev0
+- [ ] Run `uv version --bump minor --bump dev`
 - [ ] Submit a PR and merge this change
 
 ### Patch Release (X.Y.Z)
@@ -53,7 +53,7 @@ When bug fixes are made to a release, the patch version is incremented. To creat
 - [ ] Inspect the X.Y.Z milestone, make sure that only bug fixes are included, no new features or API changes
 - [ ] Inspect the X.Y+1.0 milestone, make sure there is nothing that belongs in X.Y.Z
 - [ ] Switch to the release branch: `git switch releases/vX.Y`
-- [ ] Increment the `__version__` in `torchgeo/__init__.py` from X.Y.Z-1 to X.Y.Z, commit
+- [ ] Run `uv version --bump patch`
 - [ ] Use `git cherry-pick` to add commits from the X.Y.Z milestone to this branch (_hint_: go in order from earliest to newest PR, some may require manual handling)
 - [ ] Push these updates to GitHub, no need to open a PR
 - [ ] Ensure that all unit and integration tests pass with no warnings
