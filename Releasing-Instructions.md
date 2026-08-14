@@ -31,15 +31,15 @@ When a new feature is added, the minor version is incremented. To create a minor
 - [ ] `git push upstream` and open a draft PR
 - [ ] Ensure that all new features are marked with `versionadded` or `versionchanged`
 - [ ] Ensure that all unit and integration tests pass with no warnings
-- [ ] Mark the PR as "Ready for review" and merge once approved
 - [ ] Write a draft of the release notes and share with other maintainers
-- [ ] Publish the release when ready
-- [ ] Update `docs/_static/switcher.json` with new version and set as `"preferred"` after ReadTheDocs build completes
+- [ ] Mark the PR as "Ready for review" and merge once approved
 - [ ] The release branch will be automatically deleted, restore it for future use
+- [ ] Publish the release when ready
 - [ ] Close the X.Y.0 milestone, unpin the X.Y.0 discussion
 - [ ] Return to the main branch: `git switch main; git pull`
 - [ ] Run `uv version --bump minor --bump dev`
-- [ ] Submit a PR and merge this change
+- [ ] Update `docs/_static/switcher.json` with new version and set as `"preferred"`
+- [ ] Submit a PR and merge these changes
 
 ### Patch Release (X.Y.Z)
 
@@ -49,7 +49,7 @@ When bug fixes are made to a release, the patch version is incremented. To creat
 - [ ] Issue a "last call" for new bug fixes in this discussion and on Slack
 - [ ] Create a new milestone for X.Y.Z+1
 - [ ] Move all unfinished items from the X.Y.Z milestone to X.Y.Z+1
-- [ ] Make sure all PRs are in the X.Y.Z milestone (_hint_: use `-author:app/dependabot no:milestone is:merged`)
+- [ ] Make sure all merged PRs are in a milestone (_hint_: use `-author:app/dependabot no:milestone is:merged`)
 - [ ] Inspect the X.Y.Z milestone, make sure that only bug fixes are included, no new features or API changes
 - [ ] Inspect the X.Y+1.0 milestone, make sure there is nothing that belongs in X.Y.Z
 - [ ] Switch to the release branch: `git switch releases/vX.Y`
@@ -59,8 +59,9 @@ When bug fixes are made to a release, the patch version is incremented. To creat
 - [ ] Ensure that all unit and integration tests pass with no warnings
 - [ ] Write a draft of the release notes and share with other maintainers
 - [ ] Publish the release when ready
-- [ ] Update `docs/_static/switcher.json` with new version and set as `"preferred"` after ReadTheDocs build completes
 - [ ] Close the X.Y.Z milestone, unpin the X.Y.Z discussion
+- [ ] Update `docs/_static/switcher.json` with new version and set as `"preferred"`
+- [ ] Submit a PR and merge these changes
 
 ## Releasing
 
